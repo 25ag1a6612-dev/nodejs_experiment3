@@ -54,10 +54,13 @@
                             <!-- Example item -->
                             <div class="row my-3">
                                 <div class="col-lg-6 col-12">
-                                    <h6>Product Name</h6>
-                                    <p>Price: $10.00</p>
+                                    <h6 class="fw-bold">Product Name</h6>
+                                    <p class="fw-bold">Product Price: $10.00</p>
+                                    <div class="d-flex align items -centergap -2">
+                                    <p class = "fw-bold">Quantity:</p>
                                     <input type="number" id="quantity" class="form-control" placeholder="Enter quantity"
                                         min="1" required>
+                                </div>        
                                 </div>
                                 <div class="col-lg-6 col-12 text-right">
                                     <button class="btn btn-primary flat-button" id="addToCart">Add to Cart</button>
@@ -101,6 +104,7 @@
         </div>
     </footer>
     <!--====================== footer End ======================-->
+    <script src="script.js"></script>
 </body>
 
 </html>
